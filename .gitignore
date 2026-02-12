@@ -1,0 +1,31 @@
+# --- BACKEND (Python) ---
+ai_coach_backend/venv/
+ai_coach_backend/.env
+ai_coach_backend/__pycache__/
+ai_coach_backend/*.pyc
+
+# --- FRONTEND (Flutter) ---
+ai_coach_app/build/
+ai_coach_app/.dart_tool/
+ai_coach_app/.packages
+ai_coach_app/.pub-cache/
+ai_coach_app/.flutter-plugins
+ai_coach_app/.flutter-plugins-dependencies
+ai_coach_app/ios/Flutter/Generated.xcconfig
+
+# --- WINDOWS SPECIFIC (From your second file) ---
+ai_coach_app/windows/flutter/ephemeral/
+ai_coach_app/windows/x64/
+ai_coach_app/windows/x86/
+# Global rules for Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.[Cc]ache
+!*.[Cc]ache/
+
+# --- IDE & SYSTEM ---
+.vscode/
+.idea/
+*.swp
